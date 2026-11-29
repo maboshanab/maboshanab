@@ -2,6 +2,12 @@
 
 I'm Mohamed Aboshanab, a founder and educator working in technology, international business, property and practical online learning. I founded [VISXA, Inc.](https://visxa.com/en) and [Global Expat, Inc.](https://globalexpat.net/), two independent US companies. [Great London](https://great.london) is a separate cities-research initiative. [Ask Mo](https://github.com/maboshanab/maboshanab/blob/main/projects/ask-mo/README.md) is an independent personal AI knowledge concept under development.
 
+## My Y Combinator application history
+
+Between Winter 2021 and Summer 2026, I submitted 13 applications to Y Combinator. None was selected. I wrote a batch-by-batch account of how the ideas changed, from VISXA’s early immigration marketplace to Global Expat’s cross-border business services and Safety Pickets’ steel cap for exposed worksite stakes. The archive also covers two shorter experiments, Passports Bros and NEXAW.
+
+[Read the 13 applications in context on Ask Mo](https://maboshanab.wordpress.com/2026/11/29/my-yc-application-archive-from-immigration-marketplaces-to-worksite-hardware/)
+
 ## Books by Mohamed Aboshanab
 
 [Global Personal Branding: A Practical Guide to Building Your International Presence](books/global-personal-branding/README.md) — read the story behind the book, find the English Kindle and paperback editions, and try the introduction exercise in your language.
