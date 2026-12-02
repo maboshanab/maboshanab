@@ -92,3 +92,10 @@ Explore the [public resource library](public-resources/README.md) for ten practi
 ---
 
 Public information only. Never post client records, passwords, internal project files, unpublished manuscripts, government identifiers, payment data or private source code here. Last public-link review: 23 November 2026.
+
+## Press and media reference
+
+- [Public media kit](https://mohamedaboshanabcom.wordpress.com/press-kit/)
+- [Dated source archive — 2 December 2026](https://github.com/maboshanab/maboshanab/blob/main/public-resources/press/2026-12-02-media-kit.md)
+
+Historical sources are dated references, not evidence of a current partnership or endorsement.
