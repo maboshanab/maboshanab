@@ -99,3 +99,10 @@ Public information only. Never post client records, passwords, internal project 
 - [Dated source archive — 2 December 2026](https://github.com/maboshanab/maboshanab/blob/main/public-resources/press/2026-12-02-media-kit.md)
 
 Historical sources are dated references, not evidence of a current partnership or endorsement.
+
+## Professional qualifications, memberships and achievements | المؤهلات والعضويات المهنية
+
+Explore the [bilingual evidence archive](public-resources/credentials/README.md), tracing education, technical credentials, company directorships, governance, professional development and entrepreneurship from 1999 onwards. Dates requiring evidence are marked; past affiliations do not imply current membership or practising rights.
+
+- [English chronology](https://mohamedaboshanabcom.wordpress.com/professional-credentials/) · [السجل المهني بالعربية](https://aboshanabmena.wordpress.com/professional-credentials/)
+- [English developer archive](https://maboshanab.github.io/en/mohamedaboshanabcom/professional-credentials/) · [الأرشيف العربي](https://maboshanab.github.io/ar/aboshanabmena/professional-credentials/)
