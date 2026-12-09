@@ -49,7 +49,11 @@ Course availability and pricing are controlled by the linked platforms. Educatio
 
 ### Ask Mo, Great London and VISXA for Good
 
-- [Ask Mo — public concept and guidelines](https://github.com/maboshanab/maboshanab/blob/main/projects/ask-mo/README.md) · [GitLab public introduction](https://gitlab.com/maboshanab/maboshanab/-/blob/main/projects/ask-mo/README.md) · [informational translations](https://github.com/maboshanab/maboshanab/blob/main/projects/ask-mo/i18n/README.md) · [suggest a public idea](https://github.com/maboshanab/maboshanab/issues/1). Ask Mo's personal technology is closed-source; these public resources are not a launched standalone chatbot.
+Ask Mo is my independent English–Arabic project. In the [Ask Mo Alfa at askmo.im](https://askmo.im/), you can start with a question, compare two options or draft a first outline. In the development journal I explore a different question: when someone asks in Arabic about something I originally said in English, can they find the original passage and check the answer for themselves?
+
+[Read the development journal](https://maboshanab.wordpress.com/) · [Explore the experiments](https://maboshanab.wordpress.com/experiments/) · [Visit the Ask-Mo GitHub organization](https://github.com/Ask-Mo) · [Suggest a bilingual test question](https://github.com/Ask-Mo/.github/discussions/1)
+
+- [Ask Mo — public concept and guidelines](https://github.com/maboshanab/maboshanab/blob/main/projects/ask-mo/README.md) · [GitLab public introduction](https://gitlab.com/maboshanab/maboshanab/-/blob/main/projects/ask-mo/README.md) · [informational translations](https://github.com/maboshanab/maboshanab/blob/main/projects/ask-mo/i18n/README.md) · [suggest a public idea](https://github.com/maboshanab/maboshanab/issues/1).
 - [Great London](https://great.london) is separate research into global cities and urban policy.
 - [VISXA for Good](https://visxa.org/en/) · [العربية](https://visxa.org/ar/) is a planned social-impact initiative of VISXA, Inc.; no active programmes or government partnerships are implied.
 
@@ -65,11 +69,13 @@ No. They are separate companies with different official websites, products and s
 On the English and Arabic Gumroad pages and Udemy or Skillshare profiles linked above. The Amazon creator page features product recommendations, not necessarily published books.
 
 ### Is Ask Mo open source?
-No. The publicly linked README and translations describe the proposed independent personal concept; the core technology and business records remain private.
+Ask Mo’s core technology is private. The public organization shares project notes, experiments and discussions, and readers can try the Alfa at [askmo.im](https://askmo.im/).
 
 ## بالعربية — محمد أبو شنب
 
 أنا محمد أبو شنب، رائد أعمال ومؤسس شركتَي [VISXA](https://visxa.com/ar) و[Global Expat](https://globalexpat.net/ar/) المستقلتين. أعمل في التكنولوجيا والذكاء الاصطناعي والعقارات الدولية والتعليم العملي. ومشروع «Ask Mo» مبادرة شخصية مستقلة قيد التطوير، بينما Great London مبادرة منفصلة لأبحاث المدن.
+
+في [النسخة الأولية من «اسأل مو»](https://askmo.im/) يمكنك البدء بسؤال، أو مقارنة خيارين، أو إعداد مخطط أولي لفكرة. وفي [يوميات التطوير بالعربية](https://maboshanab.wordpress.com/arabic/) أدوّن تجاربي في تتبّع مصدر الإجابة بين اللغتين. يمكنك أيضًا [اقتراح سؤال نختبره بالعربية والإنجليزية](https://github.com/Ask-Mo/.github/discussions/1).
 
 - [دليل الروابط الشخصية بالعربية](https://linktr.ee/mohamedaboshanabmena) · [الروابط بالإنجليزية](https://linktr.ee/moaboshanab)
 - [دورات Gumroad بالعربية](https://aboshanabmena.gumroad.com/) · [Udemy بالعربية](https://www.udemy.com/user/mhmd-bwshnb-2/)
