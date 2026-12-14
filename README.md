@@ -112,3 +112,16 @@ Explore the [bilingual evidence archive](public-resources/credentials/README.md)
 
 - [English chronology](https://mohamedaboshanabcom.wordpress.com/professional-credentials/) · [السجل المهني بالعربية](https://aboshanabmena.wordpress.com/professional-credentials/)
 - [English developer archive](https://maboshanab.github.io/en/mohamedaboshanabcom/professional-credentials/) · [الأرشيف العربي](https://maboshanab.github.io/ar/aboshanabmena/professional-credentials/)
+
+## Web3 research across my projects | أفكار Web3 لمشاريعي
+
+14 December 2026 · Research stage
+
+I’m exploring where Web3 could help people do something useful in the products I’m building. Each project starts with a different question.
+
+- Ask Mo — Could a free English and Arabic simulator teach someone to choose the correct USDT network and check a payment receipt using practice transactions?
+- VISXA — Could an applicant verify a document receipt while keeping their name, passport details and documents off a public blockchain?
+- Global Expat — Could a finance team match a cross-border stablecoin payment to the right invoice and spot an amount or currency mismatch?
+- NEXAW — I’m looking for a specific task where connecting a wallet would save a user time. Identifying that task comes before designing an integration.
+
+هذه أفكار قيد البحث. في «اسأل مو» أستكشف تدريبًا بالعربية والإنجليزية على اختيار الشبكة ومراجعة إيصال دفع تجريبي. وفي VISXA أبحث إمكانية التحقق من إيصال مستند مع الحفاظ على خصوصية بيانات المتقدم. أما في Global Expat فالسؤال هو كيف نطابق دفعة بفاتورتها، وفي NEXAW أبدأ بتحديد مهمة تستحق ربط محفظة من أجلها.
