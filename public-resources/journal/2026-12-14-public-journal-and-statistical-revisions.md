@@ -37,3 +37,11 @@ Prior WordPress audit 25–30 November and 1 December: 5, 33, 6, 1, 11, 10, 0 re
 - Ask Mo: compare provisional/final records in bilingual AI summaries; seven synthetic deterministic cases executed, seven matched; see [experiment](2026-12-14-revision-versus-event-exercise.md). Not a model benchmark.
 - Great London: civic data literacy lesson on revision histories and denominators, source-checked and published today. No political assessment.
 No measured search volumes or new revenue estimates. No new paid book/course, production deployment, outreach or permission change.
+
+
+## Historical bibliography addendum — 14 December 2026
+
+- Uglobal, [How will UK’s new points-based immigration system work?](https://www.uglobal.com/en/immigration/posts/how-will-uks-new-points-based-immigration-system-work/), by Mohamed Aboshanab, 3 March 2020. Externally hosted author contribution, not independent endorsement. The canonical public URL returned a cached copy on 14 December 2026 (crawl nine months old); the historical date and byline are visible. Its discussion and author biography are historical, not current legal guidance, regulatory status or professional affiliation. No images reused.
+- أُضيف المقال التاريخي المنشور في 3 مارس 2020 إلى الأرشيف الإعلامي الشخصي بالعربية والإنجليزية. لا يُستدل به على الوضع المهني أو قواعد الهجرة الحالية.
+
+Correction to the earlier press-kit status above: following the additional Uglobal retrieval, the [English](https://mohamedaboshanabcom.wordpress.com/press-kit/) and [Arabic](https://aboshanabmena.wordpress.com/press-kit-ar/) personal press-kit pages were updated and read back. The other four brand kits were left unchanged. A Kompass search snippet for Global Beam Communications refers to 2003 and satellite internet in Cairo; direct retrieval failed, the directory publication date is unknown, and the entry does not establish the founder's role. It remains a research lead, not a confirmed historical milestone. No private preview used.
