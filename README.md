@@ -41,6 +41,16 @@ Course availability and pricing are controlled by the linked platforms. Educatio
 
 [Company GitHub](https://github.com/VISXAhq) · [Company GitLab](https://gitlab.com/visxa/gitlab-profile) · [VISXA Academy](https://visxa.com/en/academy) · [UK visitor guides](https://visxa.com/en/guides) · [Free document checklist](https://visxa.com/en/uk-visitor-visa/checklist)
 
+### IQAMA (Alfa) — Residence applications in Egypt
+
+[<img src="https://avatars.githubusercontent.com/u/372669838?s=200&v=4" width="72" alt="IQAMA (Alfa)">](https://iqama.io/)
+
+At [VISXA, Inc.](https://visxa.com/en), I’m studying how AI could help people prepare residence applications in Egypt in English and Arabic. Would two people reading the same checklist in different languages know which documents to gather and what to check with the issuing authority?
+
+IQAMA is in the research stage. We don’t accept applications or personal documents.
+
+[Website](https://iqama.io/) · [English](https://iqama.github.io/) · [العربية](https://iqama.github.io/ar/) · [GitHub](https://github.com/IQAMA) · [DEV](https://dev.to/iqama) · [Bluesky](https://bsky.app/profile/iqama.io)
+
 ### Global Expat, Inc. — international real estate
 
 [Global Expat](https://globalexpat.net/) focuses on buying, selling, renting and researching international property, with specialist consultations and referrals where appropriate. Its [Arabic website](https://globalexpat.net/ar/), [property resources](https://globalexpat.net/property/) and [practical guides](https://globalexpat.net/guides/) explain the current services. Global Expat is independent of VISXA.
